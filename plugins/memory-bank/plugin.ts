@@ -103,7 +103,7 @@ export const MemoryBankPlugin: Plugin = async () => {
 
     tool: {
       memory_add: tool({
-        description: "Ajoute une entrée au Memory Bank. Categories: decision, context, preference, architecture, reminder",
+        description: "Add an entry to the Memory Bank. Categories: decision, context, preference, architecture, reminder",
         args: {
           content: tool.schema.string(),
           category: tool.schema.string(),

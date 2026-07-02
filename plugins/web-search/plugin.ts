@@ -165,7 +165,7 @@ export const WebSearchPlugin: Plugin = async () => {
     tool: {
       web_search: tool({
         description:
-          "Web search using des moteurs 100% gratuits et retourne les résultats pertinents avec titre, URL et extrait.",
+          "Web search using free engines and returns relevant results with title, URL and snippet.",
         args: {
           query: tool.schema.string(),
           num_results: tool.schema.number(),
@@ -199,7 +199,7 @@ export const WebSearchPlugin: Plugin = async () => {
             results = filterResults(results)
 
             if (results.length === 0) {
-              return "Aucun résultat trouvé."
+              return "No results found."
             }
 
             setCache(query, results, source)

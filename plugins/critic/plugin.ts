@@ -49,11 +49,11 @@ export const CriticAgentPlugin: Plugin = async () => {
             }
           }
 
-          if (code.includes("any") && !code.includes("as any")) issues.push("Utilisation de 'any' sans cast - risqué")
-          if (code.includes("console.log")) issues.push("Presence de console.log - a supprimer")
-          if (code.includes("TODO") || code.includes("FIXME")) issues.push("Presence de TODO/FIXME non résolus")
+          if (code.includes("any") && !code.includes("as any")) issues.push("Using 'any' without cast - risky")
+          if (code.includes("console.log")) issues.push("Console.log detected - remove before production")
+          if (code.includes("TODO") || code.includes("FIXME")) issues.push("Unresolved TODO/FIXME found")
           if (!code.includes("try") && (code.includes("async") || code.includes("Promise")))
-            issues.push("Fonction async sans gestion d'erreur (try/catch)")
+            issues.push("Async function without error handling (try/catch)")
 
           const score = Math.max(0, 10 - issues.length)
           const result: CriticResult = {
