@@ -193,6 +193,78 @@
       "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/knowledge-fusion/plugin.ts",
       "install_path": ".opencode/plugins/12-knowledge-fusion.ts",
       "skills": []
+    },
+    {
+      "name": "code-documenter",
+      "version": "1.0.0",
+      "title": "Code Documenter",
+      "description": "Analyzes code and generates JSDoc/TSDoc documentation blocks for all functions automatically.",
+      "category": "tools",
+      "author": "forge-agent-lol",
+      "tags": ["docs", "documentation", "jsdoc", "tsdoc"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/code-documenter/plugin.ts",
+      "install_path": ".opencode/plugins/15-code-documenter.ts",
+      "skills": []
+    },
+    {
+      "name": "pr-description",
+      "version": "1.0.0",
+      "title": "PR Description Generator",
+      "description": "Generates a GitHub PR description from the current branch's git diff. Supports simple, detailed, and standard styles.",
+      "category": "workflow",
+      "author": "forge-agent-lol",
+      "tags": ["pr", "github", "pull-request", "git"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/pr-description/plugin.ts",
+      "install_path": ".opencode/plugins/16-pr-description.ts",
+      "skills": []
+    },
+    {
+      "name": "changelog-generator",
+      "version": "1.0.0",
+      "title": "Changelog Generator",
+      "description": "Generates a changelog from git log since the last tag. Categorizes commits by type: feat, fix, refactor, etc.",
+      "category": "workflow",
+      "author": "forge-agent-lol",
+      "tags": ["changelog", "release", "git", "log"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/changelog-generator/plugin.ts",
+      "install_path": ".opencode/plugins/17-changelog-generator.ts",
+      "skills": []
+    },
+    {
+      "name": "error-translator",
+      "version": "1.0.0",
+      "title": "Error Translator",
+      "description": "Analyzes error messages and returns human-readable explanations with suggested fixes. Covers npm, TS, Python, and more.",
+      "category": "tools",
+      "author": "forge-agent-lol",
+      "tags": ["error", "debug", "fix", "translator"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/error-translator/plugin.ts",
+      "install_path": ".opencode/plugins/18-error-translator.ts",
+      "skills": []
+    },
+    {
+      "name": "template-generator",
+      "version": "1.0.0",
+      "title": "Template Generator",
+      "description": "Generates boilerplate code from templates. Supports React components, hooks, API routes, CLI tools, and Python scripts.",
+      "category": "tools",
+      "author": "forge-agent-lol",
+      "tags": ["template", "boilerplate", "scaffold", "generator"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/template-generator/plugin.ts",
+      "install_path": ".opencode/plugins/19-template-generator.ts",
+      "skills": []
+    },
+    {
+      "name": "dependency-updater",
+      "version": "1.0.0",
+      "title": "Dependency Updater",
+      "description": "Checks and updates outdated dependencies. Supports npm, pip, cargo, and go package managers.",
+      "category": "tools",
+      "author": "forge-agent-lol",
+      "tags": ["deps", "dependencies", "update", "npm", "pip"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/plugins/dependency-updater/plugin.ts",
+      "install_path": ".opencode/plugins/20-dependency-updater.ts",
+      "skills": []
     }
   ],
   "skills": [
@@ -266,7 +338,7 @@
       "name": "git-workflow",
       "version": "1.0.0",
       "title": "Git Workflow",
-      "description": "Workflow Git: conventional commits, branching strategy, rebase vs merge, PR etiquette.",
+      "description": "Git workflow: conventional commits, branching strategy, rebase vs merge, PR etiquette.",
       "category": "skills",
       "author": "forge-agent-lol",
       "tags": ["git", "workflow", "commit", "branch"],
@@ -277,12 +349,100 @@
       "name": "docker",
       "version": "1.0.0",
       "title": "Docker Patterns",
-      "description": "Patterns Docker: multi-stage builds, docker-compose, optimisation d'image, securite, healthchecks.",
+      "description": "Docker patterns: multi-stage builds, docker-compose, image optimization, security, healthchecks.",
       "category": "skills",
       "author": "forge-agent-lol",
       "tags": ["docker", "container", "devops", "deploy"],
       "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/docker.md",
       "install_path": ".opencode/skills/docker.md"
+    },
+    {
+      "name": "frontend-design",
+      "version": "1.0.0",
+      "title": "Frontend Design",
+      "description": "Guidance for distinctive, intentional visual design: typography, palette, layout, motion, and writing for interfaces.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["ui", "design", "frontend", "css", "layout", "visual"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/frontend-design.md",
+      "install_path": ".opencode/skills/frontend-design.md"
+    },
+    {
+      "name": "css-styling",
+      "version": "1.0.0",
+      "title": "CSS & Styling",
+      "description": "CSS layout, animations, responsive design, and styling best practices.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["css", "style", "layout", "flexbox", "grid", "animation"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/css-styling.md",
+      "install_path": ".opencode/skills/css-styling.md"
+    },
+    {
+      "name": "testing",
+      "version": "1.0.0",
+      "title": "Testing",
+      "description": "Testing strategies for all layers: unit, integration, e2e, frontend, backend, and E2E flows.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["test", "unit", "integration", "e2e", "jest", "vitest"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/testing.md",
+      "install_path": ".opencode/skills/testing.md"
+    },
+    {
+      "name": "accessibility",
+      "version": "1.0.0",
+      "title": "Accessibility (a11y)",
+      "description": "Web accessibility patterns: semantic HTML, ARIA, keyboard navigation, color contrast, WCAG compliance.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["a11y", "accessibility", "wcag", "aria", "keyboard", "inclusive"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/accessibility.md",
+      "install_path": ".opencode/skills/accessibility.md"
+    },
+    {
+      "name": "performance",
+      "version": "1.0.0",
+      "title": "Performance",
+      "description": "Web performance optimization: Core Web Vitals, loading strategies, image optimization, caching patterns.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["perf", "performance", "lcp", "cls", "fid", "lazy", "cache"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/performance.md",
+      "install_path": ".opencode/skills/performance.md"
+    },
+    {
+      "name": "architecture",
+      "version": "1.0.0",
+      "title": "Architecture",
+      "description": "Software architecture patterns: layered, microservices, clean architecture, system design principles.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["architecture", "design-pattern", "system-design", "clean-arch"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/architecture.md",
+      "install_path": ".opencode/skills/architecture.md"
+    },
+    {
+      "name": "clean-code",
+      "version": "1.0.0",
+      "title": "Clean Code",
+      "description": "Clean code principles: naming, functions, error handling, refactoring, and maintainability patterns.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["clean-code", "refactor", "naming", "readability", "solid"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/clean-code.md",
+      "install_path": ".opencode/skills/clean-code.md"
+    },
+    {
+      "name": "debugging",
+      "version": "1.0.0",
+      "title": "Debugging",
+      "description": "Debugging techniques and tools: reproduction, isolation, common pitfalls, network debugging.",
+      "category": "skills",
+      "author": "forge-agent-lol",
+      "tags": ["debug", "debugging", "error", "bug", "log", "trace"],
+      "download_url": "https://raw.githubusercontent.com/forge-agent-lol/marketplace/main/skills/debugging.md",
+      "install_path": ".opencode/skills/debugging.md"
     }
   ]
 }
